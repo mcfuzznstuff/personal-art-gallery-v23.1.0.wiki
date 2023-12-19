@@ -29,10 +29,10 @@ These UC were all written solely by myself, no outside input.
 ## 🤖 ChatGPT
 I prompted ChatGPT with some minor information to compare its responses with the ones I'd already written. Please note, that I wrote the above UC before even creating or using ChatGPT for the first time. Here is the [chat link](https://chat.openai.com/share/0b048b82-e608-491d-93b4-7d6a28d3f323) if you'd like to see the exact interaction, however, I'll be adding the copied prompt and responses below for easier in-site comparison.
 
-### Prompt
+### ✍️ Prompt
 Write user stories for a SaaS product that sells print-on-demand art from a private artist, who is also a SaaS Product Owner and Software Engineer, on their personal website. Persona A is a friend of the artist and not only wants to purchase prints but easily refer the site and artist to others they know both professionally and personally. Persona B is a relative of the artist and not only wants to purchase prints but easily refer the site and artist to others they know both professionally and personally. Persona C is an an acquaintance of the artist, they met at a professional networking event and came to the artist's site looking for other professional services offered by the artist.
 
-### Response
+### 🤖 Response
 Certainly! Here are user stories tailored to each persona:
 
 #### Persona A - Friend of the Artist
