@@ -100,7 +100,7 @@ Think the robot did a much better job writing these in an organized way, it cert
 
 > By meeting these acceptance criteria, the feature will ensure that Persona A can easily and effectively share the artist's website and artworks across social media and email, track their referrals, and potentially earn rewards for successful referrals.
 
-Finally, ChatGPT wrote these in seconds, whereas mine took several hours. It's apparent that, for the sake of time and clarity, it's helpful to work with ChatGPT to create and iterate on these types of artifacts, as I hope to reveal in the coming weeks. In the next phase, I'll work to combine both these versions, create truly mapped-out customer journeys for these personas, and other important discovery tools often useful in Product Management, all on this [Miro](https://miro.com/app/board/uXjVMouX5qk=/).
+Finally, ChatGPT wrote these in seconds, whereas mine took several hours. It's apparent that, for the sake of time and clarity, it's helpful to work with ChatGPT to create and iterate on these types of artifacts, as I hope to reveal in the coming weeks. In the next phase, I'll work to combine both these versions, create truly mapped-out customer journeys for these personas, and other important discovery tools often useful in Product Management. To get an update of these efforts, feel free to schedule some time via my [Calendaly](https://calendly.com/stephanie-4lq/30min) for a live walk-through of the Miro containing these efforts.
 
 
 
@@ -108,3 +108,4 @@ Finally, ChatGPT wrote these in seconds, whereas mine took several hours. It's a
 
 - 12.3.2023: Created and formatted page.
 - 12.19.2023: Added ChatGPT updates, resource links, and updates for next steps.
+- 3.20.2024: Updated links.
